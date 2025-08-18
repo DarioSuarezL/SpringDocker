@@ -19,6 +19,7 @@ pipeline {
         stage('Build & Test') {
             steps {
                 sh 'mvn -B clean package'
+                sh 'ls -l target/*.jar'
             }
         }
 
